@@ -1,0 +1,3 @@
+The quick brown fox jumps over the lazy dog.
+Model distillation transfers teacher behavior into a compact student network.
+Please verify the sample rate before writing training manifests.
