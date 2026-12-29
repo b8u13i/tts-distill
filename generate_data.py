@@ -31,7 +31,7 @@ def main() -> None:
     if args.limit > 0:
         lines = lines[: args.limit]
 
-    dtype = torch.bfloat16 if torch.cuda.is_available() else torch.float32
+    dtype = torch.float16 if torch.cuda.is_available() else torch.float32
     model = Qwen3TTSModel.from_pretrained(
         args.model_id,
         device_map="cuda:0" if torch.cuda.is_available() else "cpu",
